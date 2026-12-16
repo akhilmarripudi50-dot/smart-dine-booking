@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: smart-dine
+    runtime: docker
+    plan: free
+    healthCheckPath: /
